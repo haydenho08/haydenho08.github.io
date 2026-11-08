@@ -33,7 +33,7 @@ window.PORTFOLIO = {
 
   /*
     Projects
-    status:  "In progress", "Live" or "Complete" (Live and Complete show in green)
+    status:  e.g. "In progress", "Pre-launch", "Live" or "Complete" (Live and Complete show in green)
     result:  one line with a real number, e.g. "Monitors 120 sites per minute with 99.8% alert delivery"
     image:   a screenshot in assets/projects/, e.g. "assets/projects/studyflow.png"
     github / demo:  links. Leave "" to hide.
@@ -44,35 +44,35 @@ window.PORTFOLIO = {
       title: "StudyFlow",
       status: "Live",
       date: "Oct 2026",
-      summary: "A full-stack productivity app for students: track courses and deadlines on a calendar week view, focus with a Pomodoro timer that logs study time per course, and see weekly stats. Every query is scoped to the logged-in user, and dates stay correct across time zones and daylight saving.",
-      result: "168 automated tests (108 pytest, 60 Vitest) run in GitHub Actions CI on every commit; deployed as one Docker container with a one-click demo account.",
-      tags: ["react", "typescript", "fastapi", "postgresql", "docker", "github actions"],
+      summary: "A full-stack productivity app for students: deadlines on a calendar week view, a Pomodoro timer that logs study time per course, a grade tracker, courses shared with classmates, and a calendar feed for Google, Apple and Outlook. Every query is scoped to the logged-in user, and dates stay correct across daylight saving.",
+      result: "462 automated tests (349 pytest, 87 Vitest, 26 Playwright end-to-end) run in GitHub Actions CI; deployed as one Docker container with a one-click demo account.",
+      tags: ["react", "typescript", "fastapi", "postgresql", "docker", "playwright"],
       image: "assets/projects/studyflow.webp",
       github: "https://github.com/haydenho08/studyflow",
       demo: "https://studyflow-q3u0.onrender.com"
     },
     {
-      folder: "pulsewatch",
-      title: "PulseWatch",
-      status: "In progress",
-      date: "Oct 2026",
-      summary: "A distributed website monitoring system. Concurrent background workers run scheduled health checks from a Redis job queue, and failed checks trigger configurable retries and alerts.",
-      result: "",
-      tags: ["java", "spring boot", "postgresql", "redis", "docker"],
-      image: "",
-      github: "",
+      folder: "bloxlytics",
+      title: "Bloxlytics",
+      status: "Complete",
+      date: "Nov 2026",
+      summary: "A real-time analytics pipeline for Roblox games. A Luau SDK batches events on game servers, a Fastify API queues them in Redis Streams, and workers store each event exactly once in PostgreSQL while updating the rollups behind a live React dashboard.",
+      result: "Load-tested at 8,000 events/s sustained (about 690M a day) with 14 ms p50 ingest latency; 81 tests against real Postgres and Redis run in CI.",
+      tags: ["typescript", "node.js", "redis", "postgresql", "react", "luau"],
+      image: "assets/projects/bloxlytics.webp",
+      github: "https://github.com/haydenho08/bloxlytics",
       demo: ""
     },
     {
-      folder: "gamepulse",
-      title: "GamePulse",
-      status: "In progress",
-      date: "Oct 2026",
-      summary: "A real-time analytics platform for Roblox games. Server-side telemetry streams gameplay events into a Node.js pipeline that aggregates player sessions, progression funnels and retention into dashboards.",
-      result: "",
-      tags: ["typescript", "node.js", "postgresql", "redis", "luau"],
-      image: "",
-      github: "",
+      folder: "yuroom",
+      title: "YURoom",
+      status: "Pre-launch",
+      date: "Nov 2026",
+      summary: "Finds an empty classroom at York University to study in right now, and shows how long each one stays free. Mobile-first and login-free, with a near-me sort that keeps your location on your phone and anonymous \"actually occupied\" reports. Student-built, not affiliated with York.",
+      result: "257 automated tests (185 JUnit with Testcontainers, 72 Vitest) run in CI. Runs on a made-up demo timetable while I ask York's Registrar for permission to use the real one.",
+      tags: ["java", "spring boot", "postgresql", "react", "typescript", "docker"],
+      image: "assets/projects/yuroom.webp",
+      github: "https://github.com/haydenho08/yuroom",
       demo: ""
     }
   ],

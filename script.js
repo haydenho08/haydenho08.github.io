@@ -50,10 +50,11 @@
   function renderProjects() {
     var html = (data.projects || []).map(function (p) {
       var done = /complete|live/i.test(p.status || "");
+      var mediaHref = p.demo || p.github;   // the picture opens the demo, or the code if there's no demo
       var media = p.image
-        ? (p.demo ? '<a class="media-link" href="' + esc(p.demo) + '"' + externalAttrs(p.demo) + ' tabindex="-1" aria-hidden="true">' : "") +
+        ? (mediaHref ? '<a class="media-link" href="' + esc(mediaHref) + '"' + externalAttrs(mediaHref) + ' tabindex="-1" aria-hidden="true">' : "") +
           '<img src="' + esc(p.image) + '" alt="Screenshot of ' + esc(p.title) + '" loading="lazy" width="1280" height="640">' +
-          (p.demo ? "</a>" : "")
+          (mediaHref ? "</a>" : "")
         : '<span class="mono">screenshot coming soon</span>';
       var tags = (p.tags || []).map(function (t) { return '<li class="tag">' + esc(t) + "</li>"; }).join("");
       var links = [];
