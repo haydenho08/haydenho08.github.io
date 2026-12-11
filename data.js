@@ -64,16 +64,16 @@ window.PORTFOLIO = {
       demo: ""
     },
     {
-      folder: "yuroom",
-      title: "YURoom",
-      status: "Pre-launch",
-      date: "Nov 2026",
-      summary: "Finds an empty classroom at York University to study in right now, and shows how long each one stays free. Mobile-first and login-free, with a near-me sort that keeps your location on your phone and anonymous \"actually occupied\" reports. Student-built, not affiliated with York.",
-      result: "257 automated tests (185 JUnit with Testcontainers, 72 Vitest) run in CI. Runs on a made-up demo timetable while I ask York's Registrar for permission to use the real one.",
-      tags: ["java", "spring boot", "postgresql", "react", "typescript", "docker"],
-      image: "assets/projects/yuroom.webp",
-      github: "https://github.com/haydenho08/yuroom",
-      demo: ""
+      folder: "rewind",
+      title: "Rewind",
+      status: "Live",
+      date: "Dec 2026",
+      summary: "Real-time multiplayer netcode for a browser arena: an authoritative 30 Hz Java/Netty server and a TypeScript client with client-side prediction, server reconciliation and lag compensation that rewinds hitboxes to what the shooter saw, over a binary delta-compressed protocol.",
+      result: "Input lag at 150 ms ping cut from ~207 ms to under 33 ms; 17× less bandwidth per player; 512 bots across 16 rooms at 29.5 ticks/s on 6% CPU; hits on what players see up from 33% to 97%. 166 tests in CI.",
+      tags: ["java", "netty", "typescript", "websockets", "docker", "github actions"],
+      image: "assets/projects/rewind.webp",
+      github: "https://github.com/haydenho08/rewind",
+      demo: "https://lagless.onrender.com"
     }
   ],
 
